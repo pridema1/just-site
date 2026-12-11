@@ -182,6 +182,29 @@ ul{list-style:none;margin:0;padding:0}
 .cookie .btn-ghost{background:transparent;color:var(--off);box-shadow:inset 0 0 0 1px rgba(247,245,245,.4)}
 @media (max-width:560px){.cookie{left:12px;right:12px;bottom:12px;max-width:none}}
 
+/* Páginas Just+ e JustFix (as cores das submarcas só aparecem aqui e nos logos) */
+.sp-plus{--sub:var(--plus)}
+.sp-fix{--sub:var(--fix)}
+.sp-hero{background:var(--navy);color:var(--off);padding:150px 0 clamp(150px,16vw,220px)}
+.sp-back{display:inline-block;color:var(--concrete);font-size:14px;text-decoration:none;margin-bottom:40px}
+.sp-back:hover{color:var(--off)}
+.sp-logo{font-size:clamp(30px,3vw,40px);font-weight:700;letter-spacing:.04em;margin-bottom:24px}
+.sp-logo .plus{color:var(--plus)}
+.sp-logo .fix{color:var(--fix);font-weight:500;margin-left:6px}
+.sp-hero h1{font-size:clamp(40px,6vw,88px);font-weight:700;line-height:1.02;max-width:14ch;margin-bottom:24px}
+.sp-lead{font-size:clamp(17px,1.5vw,21px);color:var(--stone);max-width:40ch}
+.sp-video{margin-top:clamp(-130px,-12vw,-90px)}
+.sp-video video{display:block;width:100%;max-width:1200px;aspect-ratio:16/9;background:#000;border-radius:0 0 clamp(60px,10vw,140px) 0;box-shadow:0 30px 60px rgba(15,25,42,.25)}
+.sp-body{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--g) * 8);align-items:start}
+.sp-text{font-size:clamp(19px,1.7vw,24px);line-height:1.5;font-weight:300}
+.sp-items{display:grid;gap:0}
+.sp-items li{display:grid;gap:4px;padding:20px 0 20px 22px;border-bottom:1px solid #e2e0dc;position:relative}
+.sp-items li::before{content:"";position:absolute;left:0;top:28px;width:9px;height:9px;background:var(--sub);border-radius:0 0 9px 0}
+.sp-items strong{font-weight:500;font-size:18px}
+.sp-items span{color:#4a5262}
+.sp-cta{padding-block:clamp(60px,7vw,100px)}
+.sp-cta-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+
 @media (max-width:1100px){
   .cards{grid-template-columns:repeat(2,1fr)}
 }
@@ -198,7 +221,7 @@ ul{list-style:none;margin:0;padding:0}
   .numbers-in{grid-template-columns:repeat(2,1fr);row-gap:28px}
   .just{grid-template-columns:1fr}
   .just-media{aspect-ratio:16/10;border-radius:0 0 60% 0 / 0 0 50% 0}
-  .serv-grid,.contact-in{grid-template-columns:1fr}
+  .serv-grid,.contact-in,.sp-body{grid-template-columns:1fr}
 }
 @media (max-width:560px){
   .cards{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--m) * -1);padding-inline:var(--m);scrollbar-width:none}
