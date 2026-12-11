@@ -33,22 +33,22 @@
 <!-- HERO: vitrine dos empreendimentos -->
 <section class="hero" aria-roledescription="carrossel" aria-label="Empreendimentos em destaque">
   <div class="slides">
-    <article class="slide is-on" data-name="Blank Residence">
-      <img src="assets/hero-blank.jpg" alt="Blank Residence ao pôr do sol">
-      <div class="slide-copy">
-        <span class="pill pill-done">Entregue</span>
-        <h2>Blank Residence</h2>
-        <p>79 m² · 2 ou 3 dormitórios · Zona 03</p>
-        <a class="btn" href="https://pridema1.github.io/blank-prototipo/">Mais detalhes<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
-      </div>
-    </article>
-    <article class="slide" data-name="Matera by Just">
-      <img src="assets/hero-matera.jpg" alt="Matera by Just ao entardecer" loading="lazy">
+    <article class="slide is-on" data-name="Matera by Just">
+      <img src="assets/hero-matera.jpg" alt="Matera by Just ao entardecer">
       <div class="slide-copy">
         <span class="pill">Em construção</span>
         <h2>Matera by Just</h2>
         <p>105 m² · 3 quartos · Zona 03</p>
         <a class="btn" href="https://pridema1.github.io/matera-prototipo/">Mais detalhes<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
+      </div>
+    </article>
+    <article class="slide" data-name="Blank Residence">
+      <img src="assets/hero-blank.jpg" alt="Blank Residence ao pôr do sol" loading="lazy">
+      <div class="slide-copy">
+        <span class="pill pill-done">Entregue</span>
+        <h2>Blank Residence</h2>
+        <p>79 m² · 2 ou 3 dormitórios · Zona 03</p>
+        <a class="btn" href="https://pridema1.github.io/blank-prototipo/">Mais detalhes<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
       </div>
     </article>
     <article class="slide" data-name="NEO">
@@ -105,15 +105,6 @@
     </div>
 
     <div class="cards">
-      <article class="card" data-type="done">
-        <a class="card-media" href="https://pridema1.github.io/blank-prototipo/"><img src="assets/blank-torre.jpg" alt="Blank Residence" loading="lazy"><span class="pill pill-done">Entregue</span></a>
-        <div class="card-body">
-          <h3>Blank Residence</h3>
-          <p class="loc"><svg class="ic" viewBox="0 0 24 24"><use href="#i-pin"/></svg>Rua Inhaúma, 228 · Zona 03</p>
-          <ul class="specs"><li><svg class="ic" viewBox="0 0 24 24"><use href="#i-area"/></svg>79 m²</li><li><svg class="ic" viewBox="0 0 24 24"><use href="#i-bed"/></svg>2 ou 3 dorms</li></ul>
-          <a class="btn btn-dark btn-full" href="https://pridema1.github.io/blank-prototipo/">Mais detalhes</a>
-        </div>
-      </article>
       <article class="card" data-type="build">
         <a class="card-media" href="https://pridema1.github.io/matera-prototipo/"><img src="assets/matera-torre.jpg" alt="Matera by Just" loading="lazy"><span class="pill">Em construção</span></a>
         <div class="card-body">
@@ -121,6 +112,15 @@
           <p class="loc"><svg class="ic" viewBox="0 0 24 24"><use href="#i-pin"/></svg>Rua Barroso, 445 · Zona 03</p>
           <ul class="specs"><li><svg class="ic" viewBox="0 0 24 24"><use href="#i-area"/></svg>105 m²</li><li><svg class="ic" viewBox="0 0 24 24"><use href="#i-bed"/></svg>3 quartos</li></ul>
           <a class="btn btn-dark btn-full" href="https://pridema1.github.io/matera-prototipo/">Mais detalhes</a>
+        </div>
+      </article>
+      <article class="card" data-type="done">
+        <a class="card-media" href="https://pridema1.github.io/blank-prototipo/"><img src="assets/blank-torre.jpg" alt="Blank Residence" loading="lazy"><span class="pill pill-done">Entregue</span></a>
+        <div class="card-body">
+          <h3>Blank Residence</h3>
+          <p class="loc"><svg class="ic" viewBox="0 0 24 24"><use href="#i-pin"/></svg>Rua Inhaúma, 228 · Zona 03</p>
+          <ul class="specs"><li><svg class="ic" viewBox="0 0 24 24"><use href="#i-area"/></svg>79 m²</li><li><svg class="ic" viewBox="0 0 24 24"><use href="#i-bed"/></svg>2 ou 3 dorms</li></ul>
+          <a class="btn btn-dark btn-full" href="https://pridema1.github.io/blank-prototipo/">Mais detalhes</a>
         </div>
       </article>
       <article class="card" data-type="done">
@@ -200,8 +200,8 @@
       <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
       <label>Interesse
         <select name="int">
-          <option>Blank Residence</option>
           <option>Matera by Just</option>
+          <option>Blank Residence</option>
           <option>Just+ (investimento)</option>
           <option>JustFix (manutenção)</option>
           <option>Outro assunto</option>
