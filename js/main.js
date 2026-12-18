@@ -105,7 +105,7 @@
     nav.classList.toggle('is-hidden', y > lastY && y > innerHeight && !nav.classList.contains('open'));
     lastY = y;
   }});
-  ['imoveis', 'just', 'servicos', 'contato'].forEach(id => {
+  ['empreendimentos', 'just', 'servicos', 'contato'].forEach(id => {
     const link = nav.querySelector(`a[href="#${id}"]`);
     ScrollTrigger.create({ trigger: '#' + id, start: 'top 50%', end: 'bottom 50%', onToggle: s => link.classList.toggle('active', s.isActive) });
   });
